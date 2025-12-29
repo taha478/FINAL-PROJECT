@@ -1,0 +1,82 @@
+css/font-awesome.min.css html,
+body,
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-family: "RobotoDraft", "Roboto", sans-serif
+}
+
+.w3-bar-block .w3-bar-item {
+    padding: 16px
+}
+
+#mySidebar {
+    z-index: 3;
+    width: 320px;
+}
+
+#newMessage {
+    display: block;
+}
+
+#w3 {
+    width: 60%;
+}
+
+#img1 {
+    width: 15%;
+}
+
+#img2 {
+    width: 15%;
+}
+
+#img3 {
+    width: 15%;
+}
+
+#id01 {
+    z-index: 4;
+}
+
+#span {
+    display: none;
+}
+
+#Subject {
+    height: 150px;
+}
+
+#Cancle {
+    display: none;
+}
+
+#Send {
+    display: none;
+}
+
+#myOverlay {
+    cursor: pointer;
+}
+
+#div {
+    margin-left: 320px;
+}
+
+#a1 {
+    display: block;
+}
+
+#img1-1 {
+    width: 20%;
+}
+
+#img2-2 {
+    width: 20%;
+}
+
+#img3-3 {
+    width: 20%;
+}
